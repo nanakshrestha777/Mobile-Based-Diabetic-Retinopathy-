@@ -17,7 +17,8 @@ import 'database/screening_record.dart';
 // CONSTANTS
 // ─────────────────────────────────────────────────────────────────────────────
 
-const String _apiBaseUrl = 'http://192.168.1.69:8000';
+// TODO: Replace with your host PC LAN IP, for example: http://192.168.1.69:8000
+const String _apiBaseUrl = 'http://192.168.120.1:8000';
 const Duration _requestTimeout = Duration(seconds: 45);
 
 // Stage metadata
